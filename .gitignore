@@ -1,0 +1,9 @@
+# Godot generated files
+.godot/
+
+# macOS
+.DS_Store
+
+# Godot export files
+export.cfg
+export_presets.cfg
