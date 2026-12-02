@@ -1,0 +1,16 @@
+[gd_scene format=3 uid="uid://mqjku5ill24f"]
+
+[ext_resource type="Script" uid="uid://b23v361cvst6u" path="res://scripts/ball_2.gd" id="1_xm7ir"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_v0svm"]
+size = Vector2(16, 16)
+
+[node name="CharacterBody2D" type="CharacterBody2D" unique_id=578441154]
+script = ExtResource("1_xm7ir")
+
+[node name="Visual" type="Polygon2D" parent="." unique_id=1830312304]
+polygon = PackedVector2Array(0, -128, 16, -128, 16, -112, 0, -112)
+
+[node name="Collision" type="CollisionShape2D" parent="." unique_id=1856051131]
+position = Vector2(8, -120)
+shape = SubResource("RectangleShape2D_v0svm")

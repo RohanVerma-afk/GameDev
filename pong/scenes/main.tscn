@@ -1,0 +1,24 @@
+[gd_scene format=3 uid="uid://b821myv7hqira"]
+
+[ext_resource type="PackedScene" uid="uid://qet1tfjqc86l" path="res://scenes/player.tscn" id="1_o5qli"]
+[ext_resource type="PackedScene" uid="uid://3vtds5gb5o3f" path="res://scenes/top_wall.tscn" id="3_jyhfs"]
+[ext_resource type="PackedScene" uid="uid://jwg1y8df7t5p" path="res://scenes/bottom_wall.tscn" id="4_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://don8jfwmwu8jj" path="res://scenes/temp_wall.tscn" id="5_tbgi4"]
+[ext_resource type="PackedScene" uid="uid://mqjku5ill24f" path="res://scenes/ball_2d.tscn" id="6_tefeu"]
+
+[node name="Main" type="Node2D" unique_id=764010473]
+
+[node name="player" parent="." unique_id=2022657355 instance=ExtResource("1_o5qli")]
+position = Vector2(80, 324)
+
+[node name="Top_wall" parent="." unique_id=672906700 instance=ExtResource("3_jyhfs")]
+position = Vector2(576, 0)
+
+[node name="Bottom_wall" parent="." unique_id=918164654 instance=ExtResource("4_tbgi4")]
+position = Vector2(576, 648)
+
+[node name="temp_wall" parent="." unique_id=763050425 instance=ExtResource("5_tbgi4")]
+position = Vector2(1159, 322)
+
+[node name="ball_2" parent="." unique_id=578441154 instance=ExtResource("6_tefeu")]
+position = Vector2(566, 443)
